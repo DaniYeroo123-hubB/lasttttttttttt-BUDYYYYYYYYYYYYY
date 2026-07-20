@@ -1,0 +1,8 @@
+{
+  "name": "Dynamic Clock Supreme",
+  "description": "An elegant, interactive, feature-rich clock application featuring multiple clock styles (digital, minimalist word, binary, futuristic), customized alarms with repeat days, a world clock with local timezone conversions, stopwatch, precision timer, nightstand bedside mode, and smooth physics-based visual transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
